@@ -1,0 +1,258 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f5f0e8;
+  color: #2b2118;
+  font-family: 'Lato', sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #7a4f3a;
+  padding: 2rem 1rem;
+  text-align: center;
+  border-bottom: 3px solid #2b2118;
+}
+
+header h1 {
+  font-family: 'Caveat', cursive;
+  font-size: 3rem;
+  color: #f5f0e8;
+}
+
+.tagline {
+  font-family: 'Caveat', cursive;
+  font-size: 1.2rem;
+  color: #f5f0e8;
+  margin-top: 0.2rem;
+}
+
+main {
+  max-width: 680px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+.intro {
+  background-color: #ede6d6;
+  border: 2px solid #9c7c5c;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.75rem;
+  font-family: 'Caveat', cursive;
+  font-size: 1.15rem;
+  color: #6b5b4e;
+  position: relative;
+}
+
+.intro::before {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 18px;
+  background: rgba(196, 124, 62, 0.35);
+  border: 1px solid rgba(196, 124, 62, 0.5);
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%) rotate(8deg);
+  border-radius: 2px;
+}
+
+.form-section {
+  background-color: #fffdf8;
+  border: 2px solid #9c7c5c;
+  padding: 1.75rem 1.5rem;
+  box-shadow: 3px 3px 0 #9c7c5c;
+}
+
+.field-group {
+  margin-bottom: 1.4rem;
+  display: block;
+}
+
+label {
+  font-family: 'Caveat', cursive;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2b2118;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.required {
+  color: #b83232;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: #6b5b4e;
+  font-style: italic;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  background-color: #ede6d6;
+  border: 2px solid #9c7c5c;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.95rem;
+  color: #2b2118;
+  box-shadow: 2px 2px 0 #9c7c5c;
+}
+
+input::placeholder {
+  color: #6b5b4e;
+}
+
+textarea::placeholder {
+  color: #6b5b4e;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #c47c3e;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.radio-group {
+  border: 2px solid #9c7c5c;
+  padding: 0.75rem 1rem;
+}
+
+.radio-group legend {
+  font-family: 'Caveat', cursive;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2b2118;
+  padding: 0 0.4rem;
+}
+
+.radio-options {
+  margin-top: 0.5rem;
+}
+
+.radio-label {
+  display: inline-block;
+  margin-right: 1rem;
+  margin-bottom: 0.5rem;
+  font-family: 'Caveat', cursive;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.submit-btn {
+  margin-top: 0.5rem;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  background-color: #7a4f3a;
+  color: #f5f0e8;
+  font-family: 'Caveat', cursive;
+  font-size: 1.35rem;
+  font-weight: 700;
+  border: 2px solid #2b2118;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #c47c3e;
+}
+
+#feedback {
+  margin-top: 1.75rem;
+}
+
+.msg-error {
+  background-color: #fbeeee;
+  border: 2px solid #b83232;
+  padding: 1rem 1.25rem;
+  font-family: 'Caveat', cursive;
+  font-size: 1.15rem;
+  color: #b83232;
+}
+
+.msg-success {
+  background-color: #eef4ee;
+  border: 2px solid #3a6b3a;
+  padding: 1.25rem 1.5rem;
+}
+
+.msg-success h2 {
+  font-family: 'Caveat', cursive;
+  font-size: 1.6rem;
+  color: #3a6b3a;
+  margin-bottom: 0.75rem;
+}
+
+.msg-success p {
+  font-family: 'Caveat', cursive;
+  font-size: 1.1rem;
+  color: #2b2118;
+  margin-bottom: 0.4rem;
+}
+
+.msg-success p span {
+  font-weight: 700;
+  color: #7a4f3a;
+}
+
+footer {
+  text-align: center;
+  padding: 1.25rem 1rem;
+  margin-top: 2.5rem;
+  border-top: 2px solid #9c7c5c;
+  font-family: 'Caveat', cursive;
+  font-size: 1rem;
+  color: #6b5b4e;
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  main {
+    margin: 1rem auto;
+    padding: 0 0.9rem;
+  }
+
+  .form-section {
+    padding: 1.25rem 1rem;
+  }
+
+  .submit-btn {
+    font-size: 1.15rem;
+  }
+}
+
+#star-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.bg-star {
+  position: absolute;
+  color: #7a4f3a;
+  pointer-events: none;
+  user-select: none;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inkwell Studios — Commission Request</title>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div id="star-bg"></div>
+    <header>
+      <h1>Inkwell Studios</h1>
+      <p class="tagline">— digital art commissions —</p>
+    </header>
+
+    <main>
+      <section class="intro">
+        <p>Hey there! Fill out the form below to submit your commission request. I'll get back to you within 2–3 business days. Please be as detailed as you can so I know exactly what you're after.</p>
+      </section>
+
+      <section class="form-section">
+        <form id="commissionForm">
+
+          <div class="field-group">
+            <label for="clientName">Full Name <span class="required">*</span></label>
+            <input type="text" id="clientName" name="clientName" placeholder="First Name, Last Name" required>
+          </div>
+
+          <div class="field-group">
+            <label for="clientEmail">Email Address <span class="required">*</span></label>
+            <input type="email" id="clientEmail" name="clientEmail" placeholder="example@example.com" required>
+          </div>
+
+          <div class="field-group">
+            <label for="commissionType">Commission Type <span class="required">*</span></label>
+            <select id="commissionType" name="commissionType" required>
+              <option value="" disabled selected>— pick one —</option>
+              <option value="OC Illustration">OC Illustration</option>
+              <option value="Chibi">Chibi</option>
+              <option value="Portrait">Portrait</option>
+              <option value="Character Sheet">Character Sheet</option>
+              <option value="Couple Illustration">Couple Illustration</option>
+            </select>
+          </div>
+
+          <fieldset class="field-group radio-group">
+            <legend>Art Style <span class="required">*</span></legend>
+            <div class="radio-options">
+              <label class="radio-label">
+                <input type="radio" name="artStyle" value="Sketch" required>
+                Sketch
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="artStyle" value="Lineart">
+                Lineart
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="artStyle" value="Flat Color">
+                Flat Color
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="artStyle" value="Fully Rendered">
+                Fully Rendered
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="field-group">
+            <label for="description">Character / Scene Description <span class="required">*</span></label>
+            <textarea id="description" name="description" rows="5" placeholder="Describe your character, pose, background, mood, colors — anything helpful!" required minlength="20"></textarea>
+            <span class="hint">Minimum 20 characters.</span>
+          </div>
+
+          <div class="field-group">
+            <label for="deadline">Preferred Deadline <span class="required">*</span></label>
+            <input type="date" id="deadline" name="deadline" required>
+            <span class="hint">Must be at least 7 days from today.</span>
+          </div>
+
+          <button type="submit" class="submit-btn">Send My Request</button>
+        </form>
+      </section>
+
+      <section id="feedback"></section>
+    </main>
+
+    <footer>
+      <p>Inkwell Studios &copy; 2025 | commissions open</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
